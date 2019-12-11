@@ -3,5 +3,5 @@ Vẫn đề: Khi học viên giơ tay phát biểu để kết nối với giả
 
 Xử lý: 
 1. Kiểm tra quyền truy cập camera và microphone của web Tesse.
-https://drive.google.com/open?id=1Z8HweVR8quYpPB4FUsclf-oOH3xxKCML
+![](https://drive.google.com/open?id=1Z8HweVR8quYpPB4FUsclf-oOH3xxKCML)
 
