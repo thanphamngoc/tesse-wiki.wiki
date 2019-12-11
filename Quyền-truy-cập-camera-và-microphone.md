@@ -1,4 +1,4 @@
-Vẫn đề: Khi học viên giơ tay phát biểu để kết nối với giảng viên không được
+Vấn đề: Khi học viên giơ tay phát biểu để kết nối với giảng viên không được
 ![](https://drive.google.com/open?id=132vVZgVyPHIsrADqVAZrIp0QRY1lBn0E)
 
 Xử lý: 
